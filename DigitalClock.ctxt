@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=DigitalClock
+comment1.params=
+comment1.target=DigitalClock()
+comment2.params=hour\ minute\ second\ isPM
+comment2.target=DigitalClock(int,\ int,\ int,\ boolean)
+comment3.params=hour\ minute\ second\ isPM
+comment3.target=void\ setTime(int,\ int,\ int,\ boolean)
+comment4.params=
+comment4.target=void\ incrementTime()
+numComments=5

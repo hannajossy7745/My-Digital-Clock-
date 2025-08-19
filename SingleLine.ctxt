@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=SingleLine
+comment0.text=\n\ This\ program\ displays\ a\ JavaFX\ object\ to\ represent\ a\ single\ line\ \n\ @author\ -\ Hanna\ Susan\ Jossy\ \n\ @date\ -\ 26.01.25\n\ @version\ -\ Assignment\ 2\ \n
+comment1.params=x\ y\ width\ height\ isOn
+comment1.target=SingleLine(double,\ double,\ double,\ double,\ boolean)
+comment2.params=isOn
+comment2.target=void\ setIsOn(boolean)
+comment2.text=\n\ Method\:\ setIsOn\n\ This\ method\ \ Sets\ the\ state\ of\ the\ line\ (on/off)\ and\ updates\ its\ color.\n
+comment3.params=
+comment3.target=void\ updateColor()
+comment3.text=\n\ Method\:\ updateColor\n\ This\ method\ updates\ the\ line\u2019s\ color\ based\ on\ its\ current\ state\n
+comment4.params=
+comment4.target=boolean\ isOn()
+comment4.text=\n\ Method\:\ isOn\n\ This\ method\ returns\ the\ current\ state\ of\ the\ line.\n
+numComments=5

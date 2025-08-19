@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=DigitalNumber
+comment0.text=\n\ This\ program\ displays\ a\ JavaFX\ object\ to\ represent\ a\ digit\ \n\ @author\ -\ Hanna\ Susan\ Jossy\ \n\ @date\ -\ 26.01.25\n\ @version\ -\ Assignment\ 2\ \n
+comment1.params=
+comment1.target=DigitalNumber()
+comment2.params=digit
+comment2.target=void\ setNumber(int)
+numComments=3
